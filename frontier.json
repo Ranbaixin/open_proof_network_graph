@@ -15174,8 +15174,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 1
+        "active": [
+          {
+            "expires": "2026-12-26T19:40:45Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 2
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -18199,13 +18204,18 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-26T19:40:44Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -18220,8 +18230,43 @@
       "statement_hash": "a5e242b8be3f700291e0e5cf913b71caba3caa976fb6f346cc97d1d4bf57b135",
       "status": "ready",
       "tags": {
+        "deps": [
+          "homogeneous-space-exists-surjective--h1"
+        ],
+        "library": [
+          "Topology"
+        ]
+      },
+      "target_id": "homogeneous-space-exists-surjective",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "homogeneous-space-exists-surjective--h1",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-26T18:04:31Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "bb23c13c034e515b8135616dea41edd113887a2721ee8020ded72c3069f33873",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
+          "Data",
+          "Order",
           "Topology"
         ]
       },
@@ -30936,13 +30981,18 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 1
+        "active": [
+          {
+            "expires": "2026-12-26T19:41:52Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 2
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -30957,11 +31007,48 @@
       "statement_hash": "d4ae8a71795bd326f39f339b2451279004eb78dc48cf1b98bca2f379d56e44c0",
       "status": "ready",
       "tags": {
+        "deps": [
+          "second-moment--h1"
+        ],
+        "library": [
+          "Algebra",
+          "Data",
+          "Order",
+          "Topology"
+        ]
+      },
+      "target_id": "second-moment",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "second-moment--h1",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-26T18:08:14Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "19608306d851e49f323071feec387f4f7685f19fb4125708e29c2ae20ec17d2d",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
           "Algebra",
           "Data",
           "Order",
+          "SetTheory",
           "Topology"
         ]
       },
@@ -35570,6 +35657,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "90969f7f43f040c11dbf341c6e571eb3ae262018",
+  "rendered_from": "cf6c0086635fad0ce96b518cdf9a8dc68e65341e",
   "schema": "frontier/v8"
 }

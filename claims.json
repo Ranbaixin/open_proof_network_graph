@@ -501,8 +501,13 @@
       "history_count": 1
     },
     "erdos-996": {
-      "active": [],
-      "history_count": 1
+      "active": [
+        {
+          "expires": "2026-12-26T19:40:45Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 2
     },
     "exists-k": {
       "active": [],
@@ -522,6 +527,15 @@
     },
     "greens-open-problems-31-green-31-upper": {
       "active": [],
+      "history_count": 1
+    },
+    "homogeneous-space-exists-surjective": {
+      "active": [
+        {
+          "expires": "2026-12-26T19:40:44Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "is-ten-solitary": {
@@ -561,8 +575,13 @@
       "history_count": 1
     },
     "second-moment": {
-      "active": [],
-      "history_count": 1
+      "active": [
+        {
+          "expires": "2026-12-26T19:41:52Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 2
     },
     "second-moment-one-extra-worker": {
       "active": [],
@@ -1066,5 +1085,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-10T18:47:06Z"
+  "snapshot_at": "2026-12-26T18:09:05Z"
 }
