@@ -1,8 +1,14 @@
 {
   "annexes": [],
   "attempts": {
-    "assemblies": [],
-    "count": 0,
+    "assemblies": [
+      {
+        "bytes": 4240,
+        "hash": "2a3986cdf4579482d1fe286d153bdbcd39ba0b3f855cdfd97b26c932d08497e1",
+        "path": "targets/second-moment/nodes/second-moment/attempts/20261226T174803Z-Ranbaixin-partial.lean"
+      }
+    ],
+    "count": 1,
     "failure_class_histogram": {},
     "records": [],
     "refuted_route_classes": [],
@@ -10,8 +16,13 @@
   },
   "cause": null,
   "claims": {
-    "active": [],
-    "history_count": 1
+    "active": [
+      {
+        "expires": "2026-12-26T19:41:52Z",
+        "pseudonym": "Ranbaixin"
+      }
+    ],
+    "history_count": 2
   },
   "defect_claims": [],
   "deps": [],
@@ -64,7 +75,7 @@
     "present": false,
     "trust_base": null
   },
-  "rendered_from": "90969f7f43f040c11dbf341c6e571eb3ae262018",
+  "rendered_from": "0ed074f8fcfa6d785356aec9afc716041f45b80e",
   "review": null,
   "schema": "context/v13",
   "shelved": null,

@@ -1,5 +1,5 @@
 {
-  "rendered_from": "90969f7f43f040c11dbf341c6e571eb3ae262018",
+  "rendered_from": "0ed074f8fcfa6d785356aec9afc716041f45b80e",
   "schema": "glosses/v3",
   "subjects": [
     {
@@ -17,6 +17,24 @@
       "kind": "witness",
       "lean_hash": "49e1c27d45971133679341de19b0822500a9a67d3429540d7cdd74de91b72161",
       "module": null,
+      "node": "second-moment",
+      "record": "gloss"
+    },
+    {
+      "chains": [],
+      "file": "nodes/second-moment/attempts/20261226T174803Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "2a3986cdf4579482d1fe286d153bdbcd39ba0b3f855cdfd97b26c932d08497e1",
+      "module": null,
+      "node": "second-moment",
+      "record": "explainer"
+    },
+    {
+      "chains": [],
+      "file": "nodes/second-moment/attempts/20261226T174803Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "2a3986cdf4579482d1fe286d153bdbcd39ba0b3f855cdfd97b26c932d08497e1",
+      "module": "attempts/20261226T174803Z-Ranbaixin-partial.lean",
       "node": "second-moment",
       "record": "gloss"
     },
