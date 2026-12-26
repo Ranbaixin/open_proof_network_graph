@@ -41,7 +41,7 @@
       "since": null
     }
   },
-  "rendered_from": "cf6c0086635fad0ce96b518cdf9a8dc68e65341e",
+  "rendered_from": "96ceebd01260f629fa87ee84737be39f066c4689",
   "schema": "targets-index/v11",
   "targets": [
     {
@@ -75976,7 +75976,7 @@
       "digestion": {
         "closure": 0,
         "closure_explained": 0,
-        "proved": 0,
+        "proved": 1,
         "proved_explained": 0,
         "state": null
       },
@@ -75989,8 +75989,8 @@
         "blocked": 0,
         "defective": 0,
         "disputed": 0,
-        "proved": 0,
-        "ready": 2,
+        "proved": 1,
+        "ready": 3,
         "refuted": 0,
         "speculative": 0,
         "stale": 0,

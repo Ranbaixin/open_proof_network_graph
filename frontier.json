@@ -15169,7 +15169,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -15193,6 +15193,46 @@
       "refuted_route_classes": [],
       "relation": null,
       "statement_hash": "ae5e6eefd510f3f7455accbb3f5b7da52bd9e6d6f1bccd421a9b6b2c1c36184d",
+      "status": "ready",
+      "tags": {
+        "deps": [
+          "erdos-996--h1",
+          "erdos-996--h2"
+        ],
+        "library": [
+          "Algebra",
+          "Analysis",
+          "Data",
+          "GroupTheory",
+          "MeasureTheory",
+          "Order",
+          "Topology"
+        ]
+      },
+      "target_id": "erdos-996",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "erdos-996--h2",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-26T18:31:24Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "16cf929be78202fd5c20302c08e866820c1b1752799ee215094436eba02e60ce",
       "status": "ready",
       "tags": {
         "deps": [],
@@ -35657,6 +35697,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "cf6c0086635fad0ce96b518cdf9a8dc68e65341e",
+  "rendered_from": "96ceebd01260f629fa87ee84737be39f066c4689",
   "schema": "frontier/v8"
 }

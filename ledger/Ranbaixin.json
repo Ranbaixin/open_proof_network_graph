@@ -35,6 +35,42 @@
       "status": "active",
       "target": "second-moment",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261226T175304Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Lean 4.33.1 with the pinned Mathlib, kernel checked locally and by the OPN hosted gate."
+      },
+      "date": "2026-12-26T18:31:24Z",
+      "line": "proof",
+      "merge_commit": "96ceebd01260f629fa87ee84737be39f066c4689",
+      "node": "erdos-996",
+      "status": "active",
+      "target": "erdos-996",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Lean 4.33.1 with the pinned Mathlib, kernel checked locally and by the OPN hosted gate."
+      },
+      "date": "2026-12-26T18:31:24Z",
+      "line": "proof",
+      "merge_commit": "96ceebd01260f629fa87ee84737be39f066c4689",
+      "node": "erdos-996--h1",
+      "status": "active",
+      "target": "erdos-996",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",
