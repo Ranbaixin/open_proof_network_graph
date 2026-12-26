@@ -41,7 +41,7 @@
       "since": null
     }
   },
-  "rendered_from": "0ed074f8fcfa6d785356aec9afc716041f45b80e",
+  "rendered_from": "cf6c0086635fad0ce96b518cdf9a8dc68e65341e",
   "schema": "targets-index/v11",
   "targets": [
     {
@@ -158236,7 +158236,7 @@
         "defective": 0,
         "disputed": 0,
         "proved": 0,
-        "ready": 1,
+        "ready": 2,
         "refuted": 0,
         "speculative": 0,
         "stale": 0,

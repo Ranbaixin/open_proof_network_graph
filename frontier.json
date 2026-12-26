@@ -31007,11 +31007,48 @@
       "statement_hash": "d4ae8a71795bd326f39f339b2451279004eb78dc48cf1b98bca2f379d56e44c0",
       "status": "ready",
       "tags": {
+        "deps": [
+          "second-moment--h1"
+        ],
+        "library": [
+          "Algebra",
+          "Data",
+          "Order",
+          "Topology"
+        ]
+      },
+      "target_id": "second-moment",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "second-moment--h1",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-26T18:08:14Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "19608306d851e49f323071feec387f4f7685f19fb4125708e29c2ae20ec17d2d",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
           "Algebra",
           "Data",
           "Order",
+          "SetTheory",
           "Topology"
         ]
       },
@@ -35620,6 +35657,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "0ed074f8fcfa6d785356aec9afc716041f45b80e",
+  "rendered_from": "cf6c0086635fad0ce96b518cdf9a8dc68e65341e",
   "schema": "frontier/v8"
 }
