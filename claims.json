@@ -528,6 +528,15 @@
       "active": [],
       "history_count": 1
     },
+    "green-70": {
+      "active": [
+        {
+          "expires": "2026-12-27T20:24:24Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "greens-open-problems-31-green-31-upper": {
       "active": [],
       "history_count": 1
@@ -577,6 +586,15 @@
       "active": [
         {
           "expires": "2026-12-27T19:06:00Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
+    "oeis-331631-conjecture": {
+      "active": [
+        {
+          "expires": "2026-12-27T20:36:31Z",
           "pseudonym": "Ranbaixin"
         }
       ],
@@ -1130,5 +1148,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T17:05:49Z"
+  "snapshot_at": "2026-12-27T17:42:46Z"
 }
