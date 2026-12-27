@@ -17611,8 +17611,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T20:24:24Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -28605,8 +28610,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T20:36:31Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -35419,6 +35429,38 @@
       "literature": null,
       "literature_proposed": null,
       "needs": "proof",
+      "node_id": "variant-fc1a13e5",
+      "origin": "variant",
+      "ready_since": "2026-12-27T17:41:11Z",
+      "refuted_route_classes": [],
+      "relation": "refutes",
+      "statement_hash": "2368f35d84818e182100018fbd9241ac365d093ec9d6e2f04f171da9bb5a5c62",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Combinatorics",
+          "Data"
+        ]
+      },
+      "target_id": "tx-graffiti-conjecture-3",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
       "node_id": "variant-theta",
       "origin": "authored",
       "ready_since": "2026-11-28T16:58:21Z",
@@ -35959,6 +36001,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "1104dda21a163028a745e69468f085ee817b2c57",
+  "rendered_from": "edc8742acd3388676413f9773be2fc515983905e",
   "schema": "frontier/v8"
 }
