@@ -1,8 +1,14 @@
 {
   "annexes": [],
   "attempts": {
-    "assemblies": [],
-    "count": 0,
+    "assemblies": [
+      {
+        "bytes": 7412,
+        "hash": "30aaee75bc9726aca6009eea7e680a6ff87ae400d17e93ee97d90da7e0af1990",
+        "path": "targets/manickam-miklos-singhi-conjecture/nodes/manickam-miklos-singhi-conjecture/attempts/20261227T172114Z-Ranbaixin-partial.lean"
+      }
+    ],
+    "count": 1,
     "failure_class_histogram": {},
     "records": [],
     "refuted_route_classes": [],
@@ -78,7 +84,7 @@
     "present": false,
     "trust_base": null
   },
-  "rendered_from": "edc8742acd3388676413f9773be2fc515983905e",
+  "rendered_from": "737334628a7740afb37a23457d0b0ba86f0c5a93",
   "review": null,
   "schema": "context/v13",
   "shelved": null,

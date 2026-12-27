@@ -17606,7 +17606,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -17632,9 +17632,48 @@
       "statement_hash": "1730d8d5c81281f3484bc2628e4f5b1a4ad9b3ddb61822c2ff941f94d2a3385e",
       "status": "ready",
       "tags": {
-        "deps": [],
+        "deps": [
+          "green-70--h1",
+          "green-70--h2",
+          "green-70--h3"
+        ],
         "library": [
           "Data"
+        ]
+      },
+      "target_id": "green-70",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "green-70--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T18:24:26Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "0086720ec0bf3871d8cc06fc2eee5be64b809bd8ca8c3bc4b2cd577acd4ce298",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Algebra",
+          "Analysis",
+          "Data",
+          "LinearAlgebra",
+          "Order"
         ]
       },
       "target_id": "green-70",
@@ -21375,7 +21414,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -22213,8 +22252,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T21:03:55Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -27669,8 +27713,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T20:47:22Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -35421,8 +35470,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T20:49:12Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -36001,6 +36055,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "edc8742acd3388676413f9773be2fc515983905e",
+  "rendered_from": "737334628a7740afb37a23457d0b0ba86f0c5a93",
   "schema": "frontier/v8"
 }

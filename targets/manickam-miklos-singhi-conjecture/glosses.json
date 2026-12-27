@@ -1,5 +1,5 @@
 {
-  "rendered_from": "edc8742acd3388676413f9773be2fc515983905e",
+  "rendered_from": "737334628a7740afb37a23457d0b0ba86f0c5a93",
   "schema": "glosses/v3",
   "subjects": [
     {
@@ -17,6 +17,24 @@
       "kind": "witness",
       "lean_hash": "65820a4b54ac4c679d3440faab1e237c25230552cc219f95f657cbce212cace5",
       "module": null,
+      "node": "manickam-miklos-singhi-conjecture",
+      "record": "gloss"
+    },
+    {
+      "chains": [],
+      "file": "nodes/manickam-miklos-singhi-conjecture/attempts/20261227T172114Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "30aaee75bc9726aca6009eea7e680a6ff87ae400d17e93ee97d90da7e0af1990",
+      "module": null,
+      "node": "manickam-miklos-singhi-conjecture",
+      "record": "explainer"
+    },
+    {
+      "chains": [],
+      "file": "nodes/manickam-miklos-singhi-conjecture/attempts/20261227T172114Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "30aaee75bc9726aca6009eea7e680a6ff87ae400d17e93ee97d90da7e0af1990",
+      "module": "attempts/20261227T172114Z-Ranbaixin-partial.lean",
       "node": "manickam-miklos-singhi-conjecture",
       "record": "gloss"
     },

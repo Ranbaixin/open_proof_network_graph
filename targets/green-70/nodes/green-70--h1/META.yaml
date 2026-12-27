@@ -1,6 +1,6 @@
 schema: meta/v2
 id: green-70--h1
-status: ready
+status: proved
 deps: []
 statement-hash: 80d0f37dc2182927c27c488e1fcfd542fe4f756cdadbb112381c06b8c9b4c26d
 origin: compiler-derived
