@@ -16434,12 +16434,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T04:16:30Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -19923,12 +19918,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T04:37:16Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -19993,7 +19983,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -20017,6 +20007,40 @@
       "refuted_route_classes": [],
       "relation": null,
       "statement_hash": "9c15c21485e4dd398f9a3513b45a62fb2d7e96db4e8ac4be5309772b3ec94f13",
+      "status": "ready",
+      "tags": {
+        "deps": [
+          "irving-leather-pow-two--h1",
+          "irving-leather-pow-two--h2"
+        ],
+        "library": [
+          "Algebra"
+        ]
+      },
+      "target_id": "irving-leather-pow-two",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "irving-leather-pow-two--h2",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T04:20:58Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "8705701fbebed3cb28e599cbf786bc0ed90ec3f3e46fe09d4a63a280ab1e275a",
       "status": "ready",
       "tags": {
         "deps": [],
@@ -21024,12 +21048,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T04:16:11Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -30606,12 +30625,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T04:16:21Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -35899,6 +35913,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "c09ccef9c1d2306da28cdd10fbfe0f0e67ad5791",
+  "rendered_from": "74e990933c8f6da151568b2db71610e904b2b9a7",
   "schema": "frontier/v8"
 }

@@ -522,12 +522,7 @@
       "history_count": 1
     },
     "flint-hills-series-converges": {
-      "active": [
-        {
-          "expires": "2026-12-27T04:16:30Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "green-15": {
@@ -547,12 +542,7 @@
       "history_count": 1
     },
     "irving-leather-growth-rate": {
-      "active": [
-        {
-          "expires": "2026-12-27T04:37:16Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "irving-leather-pow-two": {
@@ -573,12 +563,7 @@
       "history_count": 1
     },
     "lennon-pittel-conjecture": {
-      "active": [
-        {
-          "expires": "2026-12-27T04:16:11Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "lonely-runner-conjecture": {
@@ -606,12 +591,7 @@
       "history_count": 1
     },
     "rectangles-pack-unit-square": {
-      "active": [
-        {
-          "expires": "2026-12-27T04:16:21Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "reed-omega-delta-chi-conjecture-for-finite-graphs": {
@@ -1124,5 +1104,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T03:45:47Z"
+  "snapshot_at": "2026-12-27T04:43:50Z"
 }

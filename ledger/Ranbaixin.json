@@ -341,6 +341,42 @@
       "status": "active",
       "target": "irving-leather-growth-rate",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261227T032006Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T04:20:58Z",
+      "line": "proof",
+      "merge_commit": "74e990933c8f6da151568b2db71610e904b2b9a7",
+      "node": "irving-leather-pow-two",
+      "status": "active",
+      "target": "irving-leather-pow-two",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T04:20:58Z",
+      "line": "proof",
+      "merge_commit": "74e990933c8f6da151568b2db71610e904b2b9a7",
+      "node": "irving-leather-pow-two--h1",
+      "status": "active",
+      "target": "irving-leather-pow-two",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",
