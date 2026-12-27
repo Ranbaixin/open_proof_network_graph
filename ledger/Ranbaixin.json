@@ -442,6 +442,60 @@
       "status": "active",
       "target": "tx-graffiti-conjecture-3",
       "tooling": "OpenAI GPT-6 using OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261227T173251Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T18:08:54Z",
+      "line": "proof",
+      "merge_commit": "07bd65ee771ec3f7a43e41875241744cd0f6f30b",
+      "node": "green-70",
+      "status": "active",
+      "target": "green-70",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T18:08:54Z",
+      "line": "proof",
+      "merge_commit": "07bd65ee771ec3f7a43e41875241744cd0f6f30b",
+      "node": "green-70--h1",
+      "status": "active",
+      "target": "green-70",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T18:08:54Z",
+      "line": "proof",
+      "merge_commit": "07bd65ee771ec3f7a43e41875241744cd0f6f30b",
+      "node": "green-70--h2",
+      "status": "active",
+      "target": "green-70",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",
