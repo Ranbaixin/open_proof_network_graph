@@ -15909,7 +15909,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -15935,8 +15935,44 @@
       "statement_hash": "9b7b4eee2247da6db1afd1f74e484ab052f20f7f0fa524a02a11b7afda06a983",
       "status": "ready",
       "tags": {
+        "deps": [
+          "exists-weakly-first-countable-compact-not-first-countable--h1",
+          "exists-weakly-first-countable-compact-not-first-countable--h2",
+          "exists-weakly-first-countable-compact-not-first-countable--h3"
+        ],
+        "library": [
+          "Topology"
+        ]
+      },
+      "target_id": "exists-weakly-first-countable-compact-not-first-countable",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "exists-weakly-first-countable-compact-not-first-countable--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T02:34:28Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "c32d215d0f36b6aa84cf57a829ae8c19238531abcb88be8c39a0bc8ea384cf39",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
+          "Data",
           "Topology"
         ]
       },
@@ -30525,7 +30561,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -30551,9 +30587,47 @@
       "statement_hash": "2e5ee4f128e7d495fe807df40749fb60189c38105a4a2c1344710a50e3f32bc7",
       "status": "ready",
       "tags": {
-        "deps": [],
+        "deps": [
+          "rectangles-pack-unit-square--h1",
+          "rectangles-pack-unit-square--h2",
+          "rectangles-pack-unit-square--h3"
+        ],
         "library": [
           "Data"
+        ]
+      },
+      "target_id": "rectangles-pack-unit-square",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "rectangles-pack-unit-square--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T02:56:35Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "4e7377b2c54ecb0e0f2cc7b1e844810617d90dae37b1a70b9747a4f0866a8a1c",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Algebra",
+          "Analysis",
+          "Data",
+          "Topology"
         ]
       },
       "target_id": "rectangles-pack-unit-square",
@@ -35785,6 +35859,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "c7537560fc7cb7c0c7fe5587dfddb19c3c39ec14",
+  "rendered_from": "68f1b06142bcb89d6b39d00404607daf6bee22ce",
   "schema": "frontier/v8"
 }
