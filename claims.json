@@ -501,12 +501,7 @@
       "history_count": 1
     },
     "erdos-996": {
-      "active": [
-        {
-          "expires": "2026-12-26T19:40:45Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 2
     },
     "exists-k": {
@@ -515,6 +510,15 @@
     },
     "finrank-adjoin-triple-le": {
       "active": [],
+      "history_count": 1
+    },
+    "flint-hills-series-converges": {
+      "active": [
+        {
+          "expires": "2026-12-27T04:16:30Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "green-15": {
@@ -530,9 +534,13 @@
       "history_count": 1
     },
     "homogeneous-space-exists-surjective": {
+      "active": [],
+      "history_count": 1
+    },
+    "irving-leather-growth-rate": {
       "active": [
         {
-          "expires": "2026-12-26T19:40:44Z",
+          "expires": "2026-12-27T04:37:16Z",
           "pseudonym": "Ranbaixin"
         }
       ],
@@ -544,6 +552,15 @@
     },
     "kourovka-1-35c": {
       "active": [],
+      "history_count": 1
+    },
+    "lennon-pittel-conjecture": {
+      "active": [
+        {
+          "expires": "2026-12-27T04:16:11Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "lonely-runner-conjecture": {
@@ -570,17 +587,21 @@
       "active": [],
       "history_count": 1
     },
+    "rectangles-pack-unit-square": {
+      "active": [
+        {
+          "expires": "2026-12-27T04:16:21Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "reed-omega-delta-chi-conjecture-for-finite-graphs": {
       "active": [],
       "history_count": 1
     },
     "second-moment": {
-      "active": [
-        {
-          "expires": "2026-12-26T19:41:52Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 2
     },
     "second-moment-one-extra-worker": {
@@ -1085,5 +1106,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-26T18:43:49Z"
+  "snapshot_at": "2026-12-27T01:38:25Z"
 }

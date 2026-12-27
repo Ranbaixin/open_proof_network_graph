@@ -15174,12 +15174,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-26T19:40:45Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 2
       },
       "dormant": false,
@@ -16393,13 +16388,18 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T04:16:30Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -16414,11 +16414,50 @@
       "statement_hash": "b6d22a9d388d0ff0b6940ce86b9d748b324cedd5f2ca3b65339825eb18c417b7",
       "status": "ready",
       "tags": {
+        "deps": [
+          "flint-hills-series-converges--h1",
+          "flint-hills-series-converges--h2",
+          "flint-hills-series-converges--h3"
+        ],
+        "library": [
+          "Algebra",
+          "Analysis",
+          "Data",
+          "Topology"
+        ]
+      },
+      "target_id": "flint-hills-series-converges",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "flint-hills-series-converges--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T01:31:06Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "9eb8a70c81c85bb13041117eaf45a39c27d68ba76d20d90092de9f6e96683124",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
           "Algebra",
           "Analysis",
           "Data",
+          "Order",
           "Topology"
         ]
       },
@@ -18249,12 +18288,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-26T19:40:44Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -19848,8 +19882,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T04:37:16Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -20904,8 +20943,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T04:16:11Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -30442,8 +30486,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T04:16:21Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -31026,12 +31075,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-26T19:41:52Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 2
       },
       "dormant": false,
@@ -35697,6 +35741,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "96ceebd01260f629fa87ee84737be39f066c4689",
+  "rendered_from": "a47fd6fc39a866bf3ec9a304cb110aad95306215",
   "schema": "frontier/v8"
 }

@@ -71,6 +71,60 @@
       "status": "active",
       "target": "erdos-996",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261227T012134Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T01:31:06Z",
+      "line": "proof",
+      "merge_commit": "a47fd6fc39a866bf3ec9a304cb110aad95306215",
+      "node": "flint-hills-series-converges",
+      "status": "active",
+      "target": "flint-hills-series-converges",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T01:31:06Z",
+      "line": "proof",
+      "merge_commit": "a47fd6fc39a866bf3ec9a304cb110aad95306215",
+      "node": "flint-hills-series-converges--h1",
+      "status": "active",
+      "target": "flint-hills-series-converges",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T01:31:06Z",
+      "line": "proof",
+      "merge_commit": "a47fd6fc39a866bf3ec9a304cb110aad95306215",
+      "node": "flint-hills-series-converges--h2",
+      "status": "active",
+      "target": "flint-hills-series-converges",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",
