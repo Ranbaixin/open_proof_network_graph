@@ -508,6 +508,15 @@
       "active": [],
       "history_count": 1
     },
+    "exists-weakly-first-countable-compact-not-first-countable": {
+      "active": [
+        {
+          "expires": "2026-12-27T04:45:34Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "finrank-adjoin-triple-le": {
       "active": [],
       "history_count": 1
@@ -1106,5 +1115,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T01:38:25Z"
+  "snapshot_at": "2026-12-27T02:06:36Z"
 }

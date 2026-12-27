@@ -15914,8 +15914,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T04:45:34Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -20938,7 +20943,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -20964,12 +20969,51 @@
       "statement_hash": "83eb0d71fedba6d29533c8e450982e6934d8adf164649e5f203e95fa115f9a65",
       "status": "ready",
       "tags": {
-        "deps": [],
+        "deps": [
+          "lennon-pittel-conjecture--h1",
+          "lennon-pittel-conjecture--h2",
+          "lennon-pittel-conjecture--h3"
+        ],
         "library": [
           "Data",
           "MeasureTheory",
           "Order",
           "Probability",
+          "Topology"
+        ]
+      },
+      "target_id": "lennon-pittel-conjecture",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "lennon-pittel-conjecture--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T01:55:48Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "195f9367e0885176e756ba823866eaf02d4b6af85ab1b883896704fecb46f04a",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Algebra",
+          "Data",
+          "Order",
+          "SetTheory",
           "Topology"
         ]
       },
@@ -35741,6 +35785,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "a47fd6fc39a866bf3ec9a304cb110aad95306215",
+  "rendered_from": "c7537560fc7cb7c0c7fe5587dfddb19c3c39ec14",
   "schema": "frontier/v8"
 }
