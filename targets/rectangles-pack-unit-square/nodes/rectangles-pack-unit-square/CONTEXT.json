@@ -1,8 +1,14 @@
 {
   "annexes": [],
   "attempts": {
-    "assemblies": [],
-    "count": 0,
+    "assemblies": [
+      {
+        "bytes": 7486,
+        "hash": "09e5e52762477286b36efd74eeaf1c3e95bb97efa97aa3697a2c4b3993908b66",
+        "path": "targets/rectangles-pack-unit-square/nodes/rectangles-pack-unit-square/attempts/20261227T013608Z-Ranbaixin-partial.lean"
+      }
+    ],
+    "count": 1,
     "failure_class_histogram": {},
     "records": [],
     "refuted_route_classes": [],
@@ -50,7 +56,7 @@
     "present": false,
     "trust_base": null
   },
-  "rendered_from": "c7537560fc7cb7c0c7fe5587dfddb19c3c39ec14",
+  "rendered_from": "2980e6fa14306244d9376ddc6443950caba4dbcd",
   "review": null,
   "schema": "context/v13",
   "shelved": null,

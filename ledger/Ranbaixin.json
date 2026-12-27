@@ -179,6 +179,60 @@
       "status": "active",
       "target": "lennon-pittel-conjecture",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261227T014817Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T02:34:28Z",
+      "line": "proof",
+      "merge_commit": "2980e6fa14306244d9376ddc6443950caba4dbcd",
+      "node": "exists-weakly-first-countable-compact-not-first-countable",
+      "status": "active",
+      "target": "exists-weakly-first-countable-compact-not-first-countable",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T02:34:28Z",
+      "line": "proof",
+      "merge_commit": "2980e6fa14306244d9376ddc6443950caba4dbcd",
+      "node": "exists-weakly-first-countable-compact-not-first-countable--h1",
+      "status": "active",
+      "target": "exists-weakly-first-countable-compact-not-first-countable",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T02:34:28Z",
+      "line": "proof",
+      "merge_commit": "2980e6fa14306244d9376ddc6443950caba4dbcd",
+      "node": "exists-weakly-first-countable-compact-not-first-countable--h2",
+      "status": "active",
+      "target": "exists-weakly-first-countable-compact-not-first-countable",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",

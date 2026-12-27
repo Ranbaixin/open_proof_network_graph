@@ -1,5 +1,5 @@
 {
-  "rendered_from": "c7537560fc7cb7c0c7fe5587dfddb19c3c39ec14",
+  "rendered_from": "2980e6fa14306244d9376ddc6443950caba4dbcd",
   "schema": "glosses/v3",
   "subjects": [
     {
@@ -17,6 +17,24 @@
       "kind": "witness",
       "lean_hash": "32191282b59ec9c3aac4917abe1753b3f8591bfca165f068e5507919ad9bc166",
       "module": null,
+      "node": "rectangles-pack-unit-square",
+      "record": "gloss"
+    },
+    {
+      "chains": [],
+      "file": "nodes/rectangles-pack-unit-square/attempts/20261227T013608Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "09e5e52762477286b36efd74eeaf1c3e95bb97efa97aa3697a2c4b3993908b66",
+      "module": null,
+      "node": "rectangles-pack-unit-square",
+      "record": "explainer"
+    },
+    {
+      "chains": [],
+      "file": "nodes/rectangles-pack-unit-square/attempts/20261227T013608Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "09e5e52762477286b36efd74eeaf1c3e95bb97efa97aa3697a2c4b3993908b66",
+      "module": "attempts/20261227T013608Z-Ranbaixin-partial.lean",
       "node": "rectangles-pack-unit-square",
       "record": "gloss"
     },

@@ -15909,7 +15909,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -15935,8 +15935,44 @@
       "statement_hash": "9b7b4eee2247da6db1afd1f74e484ab052f20f7f0fa524a02a11b7afda06a983",
       "status": "ready",
       "tags": {
+        "deps": [
+          "exists-weakly-first-countable-compact-not-first-countable--h1",
+          "exists-weakly-first-countable-compact-not-first-countable--h2",
+          "exists-weakly-first-countable-compact-not-first-countable--h3"
+        ],
+        "library": [
+          "Topology"
+        ]
+      },
+      "target_id": "exists-weakly-first-countable-compact-not-first-countable",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "exists-weakly-first-countable-compact-not-first-countable--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T02:34:28Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "c32d215d0f36b6aa84cf57a829ae8c19238531abcb88be8c39a0bc8ea384cf39",
+      "status": "ready",
+      "tags": {
         "deps": [],
         "library": [
+          "Data",
           "Topology"
         ]
       },
@@ -30525,7 +30561,7 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
@@ -35785,6 +35821,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "c7537560fc7cb7c0c7fe5587dfddb19c3c39ec14",
+  "rendered_from": "2980e6fa14306244d9376ddc6443950caba4dbcd",
   "schema": "frontier/v8"
 }
