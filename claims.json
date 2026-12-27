@@ -524,6 +524,15 @@
       "active": [],
       "history_count": 1
     },
+    "green-28": {
+      "active": [
+        {
+          "expires": "2026-12-27T21:34:29Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "green-29": {
       "active": [],
       "history_count": 1
@@ -1175,5 +1184,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T18:25:13Z"
+  "snapshot_at": "2026-12-27T18:41:10Z"
 }

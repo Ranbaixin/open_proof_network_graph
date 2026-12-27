@@ -1,6 +1,6 @@
 schema: meta/v2
 id: manickam-miklos-singhi-conjecture--h2
-status: ready
+status: proved
 deps: []
 statement-hash: 4699a3599734d9ff0e0bb7efe218bd9ac211f21b8b9f55f861cf56b960db8587
 origin: compiler-derived

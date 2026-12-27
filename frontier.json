@@ -16914,8 +16914,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T21:34:29Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -21438,6 +21443,43 @@
       "refuted_route_classes": [],
       "relation": null,
       "statement_hash": "3876779cf31aa74591ba6553f92315077c93a70f989e8db99e95d3cca4763d23",
+      "status": "ready",
+      "tags": {
+        "deps": [
+          "manickam-miklos-singhi-conjecture--h1",
+          "manickam-miklos-singhi-conjecture--h2",
+          "manickam-miklos-singhi-conjecture--h3",
+          "manickam-miklos-singhi-conjecture--h4"
+        ],
+        "library": [
+          "Algebra",
+          "Data"
+        ]
+      },
+      "target_id": "manickam-miklos-singhi-conjecture",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "manickam-miklos-singhi-conjecture--h4",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T18:40:21Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "384c0d99996bc1524b7c8bfd2f2b9a897278c65bd04ad96ebc1a205db142900d",
       "status": "ready",
       "tags": {
         "deps": [],
@@ -36055,6 +36097,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "737334628a7740afb37a23457d0b0ba86f0c5a93",
+  "rendered_from": "e79c40aafb590c24eb795223cb480b186924d380",
   "schema": "frontier/v8"
 }
