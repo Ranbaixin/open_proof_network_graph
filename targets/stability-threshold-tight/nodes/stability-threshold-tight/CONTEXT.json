@@ -10,8 +10,13 @@
   },
   "cause": null,
   "claims": {
-    "active": [],
-    "history_count": 2
+    "active": [
+      {
+        "expires": "2026-12-27T22:14:18Z",
+        "pseudonym": "Ranbaixin"
+      }
+    ],
+    "history_count": 3
   },
   "defect_claims": [],
   "deps": [],
@@ -55,7 +60,7 @@
     "present": false,
     "trust_base": null
   },
-  "rendered_from": "e79c40aafb590c24eb795223cb480b186924d380",
+  "rendered_from": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
   "review": null,
   "schema": "context/v13",
   "shelved": null,
