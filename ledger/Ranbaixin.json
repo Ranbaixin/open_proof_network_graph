@@ -568,6 +568,60 @@
       "status": "active",
       "target": "manickam-miklos-singhi-conjecture",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261227T190549Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T19:32:35Z",
+      "line": "proof",
+      "merge_commit": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
+      "node": "green-28",
+      "status": "active",
+      "target": "green-28",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T19:32:35Z",
+      "line": "proof",
+      "merge_commit": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
+      "node": "green-28--h1",
+      "status": "active",
+      "target": "green-28",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T19:32:35Z",
+      "line": "proof",
+      "merge_commit": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
+      "node": "green-28--h2",
+      "status": "active",
+      "target": "green-28",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",

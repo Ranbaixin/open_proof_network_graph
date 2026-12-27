@@ -352,6 +352,15 @@
       "active": [],
       "history_count": 1
     },
+    "erdos-120": {
+      "active": [
+        {
+          "expires": "2026-12-27T21:55:04Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "erdos-156": {
       "active": [],
       "history_count": 5
@@ -395,6 +404,15 @@
     "erdos-573": {
       "active": [],
       "history_count": 2
+    },
+    "erdos-595": {
+      "active": [
+        {
+          "expires": "2026-12-27T22:33:31Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
     },
     "erdos-624": {
       "active": [],
@@ -592,12 +610,7 @@
       "history_count": 1
     },
     "monolithic-space-exists-nhds-generated-countable": {
-      "active": [
-        {
-          "expires": "2026-12-27T19:06:00Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "oeis-100800-conjecture": {
@@ -628,12 +641,7 @@
       "history_count": 1
     },
     "of-t2-of-toronto-space": {
-      "active": [
-        {
-          "expires": "2026-12-27T19:24:27Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "pierce-birkhoff-conjecture": {
@@ -745,8 +753,13 @@
       "history_count": 1
     },
     "stability-threshold-tight": {
-      "active": [],
-      "history_count": 2
+      "active": [
+        {
+          "expires": "2026-12-27T22:14:18Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 3
     },
     "tx-graffiti-conjecture-3": {
       "active": [
@@ -1184,5 +1197,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T18:41:10Z"
+  "snapshot_at": "2026-12-27T19:42:55Z"
 }
