@@ -415,12 +415,7 @@
       "history_count": 2
     },
     "erdos-595": {
-      "active": [
-        {
-          "expires": "2026-12-27T22:33:31Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "erdos-624": {
@@ -1196,5 +1191,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T20:07:53Z"
+  "snapshot_at": "2026-12-27T20:15:53Z"
 }
