@@ -15914,12 +15914,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T04:45:34Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -19988,12 +19983,7 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [
-          {
-            "expires": "2026-12-27T06:03:46Z",
-            "pseudonym": "Ranbaixin"
-          }
-        ],
+        "active": [],
         "history_count": 1
       },
       "dormant": false,
@@ -21385,8 +21375,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T20:03:05Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -21805,13 +21800,18 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T19:06:00Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -21826,9 +21826,45 @@
       "statement_hash": "77899c97054189048a839f3fda09315173f150f002881383b0dc08b9426d0e21",
       "status": "ready",
       "tags": {
-        "deps": [],
+        "deps": [
+          "monolithic-space-exists-nhds-generated-countable--h1",
+          "monolithic-space-exists-nhds-generated-countable--h2",
+          "monolithic-space-exists-nhds-generated-countable--h3"
+        ],
         "library": [
           "Order",
+          "Topology"
+        ]
+      },
+      "target_id": "monolithic-space-exists-nhds-generated-countable",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "monolithic-space-exists-nhds-generated-countable--h3",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-27T16:42:10Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "9360d9c71ba461005c9b213feba0b1b3f13388b6a25d7a6b56bc2bc6312badf5",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Data",
           "Topology"
         ]
       },
@@ -29356,8 +29392,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T19:24:27Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -32419,8 +32460,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-27T19:47:38Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -35913,6 +35959,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "74e990933c8f6da151568b2db71610e904b2b9a7",
+  "rendered_from": "1104dda21a163028a745e69468f085ee817b2c57",
   "schema": "frontier/v8"
 }

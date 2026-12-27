@@ -509,12 +509,7 @@
       "history_count": 1
     },
     "exists-weakly-first-countable-compact-not-first-countable": {
-      "active": [
-        {
-          "expires": "2026-12-27T04:45:34Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "finrank-adjoin-triple-le": {
@@ -546,12 +541,7 @@
       "history_count": 1
     },
     "irving-leather-pow-two": {
-      "active": [
-        {
-          "expires": "2026-12-27T06:03:46Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "is-ten-solitary": {
@@ -570,8 +560,35 @@
       "active": [],
       "history_count": 1
     },
+    "manickam-miklos-singhi-conjecture": {
+      "active": [
+        {
+          "expires": "2026-12-27T20:03:05Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "mathoverflow-235893": {
       "active": [],
+      "history_count": 1
+    },
+    "monolithic-space-exists-nhds-generated-countable": {
+      "active": [
+        {
+          "expires": "2026-12-27T19:06:00Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
+    "of-t2-of-toronto-space": {
+      "active": [
+        {
+          "expires": "2026-12-27T19:24:27Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "pierce-birkhoff-conjecture": {
@@ -685,6 +702,15 @@
     "stability-threshold-tight": {
       "active": [],
       "history_count": 2
+    },
+    "tx-graffiti-conjecture-3": {
+      "active": [
+        {
+          "expires": "2026-12-27T19:47:38Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
     },
     "variant-0691f5bb": {
       "active": [],
@@ -1104,5 +1130,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T04:43:50Z"
+  "snapshot_at": "2026-12-27T17:05:49Z"
 }
