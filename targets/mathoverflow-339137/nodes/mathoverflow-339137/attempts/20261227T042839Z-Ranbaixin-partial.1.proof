@@ -1,0 +1,194 @@
+-- hole: collision
+-- Related coefficient argument after reversal: E. Hasanbegović,
+-- Structural Results on the Unfair 0-1 Polynomial Conjecture,
+-- Section 2, Lemma 3 and Theorem 1, arXiv:2611.14596.
+/-- A non-binary coefficient, indexed from the leading term. -/
+private def NonunitDrop (P : ℝ[X]) (d : ℕ) : Prop :=
+  ∃ i : ℕ, i + d = P.natDegree ∧ P.coeff i ≠ 0 ∧ P.coeff i ≠ 1
+
+private theorem badDropExists {P : ℝ[X]} (h : ¬ IsZeroOne P) : ∃ d, NonunitDrop P d := by
+  by_contra bad
+  apply h
+  intro c hc
+  obtain ⟨i, hi, rfl⟩ := Polynomial.mem_coeffs_iff.mp hc
+  have hpi := Polynomial.mem_support_iff.mp hi
+  apply Finset.mem_singleton.mpr
+  by_contra h1
+  exact bad ⟨P.natDegree - i, i, Nat.add_sub_of_le (Polynomial.le_natDegree_of_ne_zero hpi), hpi, h1⟩
+
+private theorem nzpos (P : ℝ[X]) (hp : ∀ c ∈ P.coeffs, 0 ≤ c)
+    (i : ℕ) (hi : P.coeff i ≠ 0) : 0 < P.coeff i :=
+  lt_of_le_of_ne (hp _ (Polynomial.mem_coeffs_iff.mpr
+    ⟨i, Polynomial.mem_support_iff.mpr hi, rfl⟩)) (Ne.symm hi)
+
+private theorem firstInLeft (P Q : ℝ[X]) (hP : P.Monic) (hQ : Q.Monic)
+    (hp : ∀ c ∈ P.coeffs, 0 ≤ c) (hq : ∀ c ∈ Q.coeffs, 0 ≤ c)
+    (hb : IsZeroOne (P * Q)) (d : ℕ) (bad : NonunitDrop P d)
+    (early : ∀ k < d, ¬ (NonunitDrop P k ∨ NonunitDrop Q k)) :
+    0 < d ∧ ∃ i j : ℕ, i + d = P.natDegree ∧ j + d = Q.natDegree ∧
+      0 < P.coeff i ∧ 0 < Q.coeff j ∧ P.coeff i + Q.coeff j = 1 := by
+  obtain ⟨i, hi, hpi, hbad⟩ := bad
+  have hd : 0 < d := by
+    by_contra! h
+    exact hbad ((congrArg P.coeff (show i = P.natDegree by omega)).trans hP.coeff_natDegree)
+  let n := i + Q.natDegree
+  let S := Finset.HasAntidiagonal.antidiagonal n
+  let f := fun z : ℕ × ℕ => P.coeff z.1 * Q.coeff z.2
+  have hS : (i, Q.natDegree) ∈ S := Finset.HasAntidiagonal.mem_antidiagonal.mpr rfl
+  have hf : f (i, Q.natDegree) = P.coeff i := by simp [f, hQ.coeff_natDegree]
+  have hnn : ∀ z ∈ S, 0 ≤ f z := by
+    rintro ⟨a,b⟩ _
+    by_cases ha : P.coeff a = 0
+    · simp [f, ha]
+    by_cases hb' : Q.coeff b = 0
+    · simp [f, hb']
+    exact (mul_pos (nzpos P hp a ha) (nzpos Q hq b hb')).le
+  have hpos := nzpos P hp i hpi
+  have hone : ∑ z ∈ S, f z = 1 := by
+    have heq : ∑ z ∈ S, f z = (P * Q).coeff n := (Polynomial.coeff_mul P Q n).symm
+    have hprod : 0 < (P * Q).coeff n := by
+      rw [← heq]
+      exact (hf.symm ▸ hpos : 0 < f (i, Q.natDegree)).trans_le (Finset.single_le_sum hnn hS)
+    exact heq.trans (Finset.mem_singleton.mp
+      (hb (Polynomial.mem_coeffs_iff.mpr ⟨n, Polynomial.mem_support_iff.mpr hprod.ne', rfl⟩)))
+  -- Before d every supported term is a unit. An interior pair would
+  -- therefore consume the full product coefficient in addition to P_i.
+  have unique : ∀ z ∈ S, z ≠ (i, Q.natDegree) → f z ≠ 0 → z.1 = P.natDegree := by
+    rintro ⟨a,b⟩ hab hne hz
+    have he : a + b = i + Q.natDegree := Finset.HasAntidiagonal.mem_antidiagonal.mp hab
+    have ha : P.coeff a ≠ 0 := fun h => hz (by simp [f,h])
+    have hb' : Q.coeff b ≠ 0 := fun h => hz (by simp [f,h])
+    have ha' := Polynomial.le_natDegree_of_ne_zero ha
+    have hb'' := Polynomial.le_natDegree_of_ne_zero hb'
+    have hlt : i < a := by
+      by_contra h
+      exact hne (Prod.ext (by dsimp; omega) (by dsimp; omega))
+    change a = P.natDegree
+    by_contra htop
+    have hpa : P.coeff a = 1 := by
+      by_contra h
+      exact early (P.natDegree - a) (by omega) (Or.inl ⟨a, by omega, ha, h⟩)
+    have hqb : Q.coeff b = 1 := by
+      by_contra h
+      exact early (Q.natDegree - b) (by omega) (Or.inr ⟨b, by omega, hb', h⟩)
+    have sub : {(a,b), (i,Q.natDegree)} ⊆ S :=
+      Finset.insert_subset hab (Finset.singleton_subset_iff.mpr hS)
+    have hu := Finset.sum_le_sum_of_subset_of_nonneg (f := f) sub (fun z hz _ => hnn z hz)
+    have hunit : f (a,b) = 1 := by simp [f,hpa,hqb]
+    rw [hone, Finset.sum_pair hne, hf, hunit] at hu
+    linarith
+  have other : ∃ z ∈ S, z ≠ (i, Q.natDegree) ∧ f z ≠ 0 := by
+    by_contra! h
+    apply hbad
+    rw [← hf, ← hone]
+    exact (Finset.sum_eq_single_of_mem _ hS h).symm
+  obtain ⟨⟨a,j⟩, haj, hne, hz⟩ := other
+  have ha : a = P.natDegree := unique _ haj hne hz
+  subst a
+  have hj : P.natDegree + j = i + Q.natDegree := Finset.HasAntidiagonal.mem_antidiagonal.mp haj
+  have hf' : f (P.natDegree,j) = Q.coeff j := by simp [f,hP.coeff_natDegree]
+  refine ⟨hd,i,j,hi,by omega,hpos,nzpos Q hq j (hf' ▸ hz),?_⟩
+  have sub : {(P.natDegree,j), (i,Q.natDegree)} ⊆ S :=
+    Finset.insert_subset haj (Finset.singleton_subset_iff.mpr hS)
+  have heq : ∑ z ∈ ({(P.natDegree,j), (i,Q.natDegree)} : Finset (ℕ × ℕ)), f z = ∑ z ∈ S, f z := by
+    apply Finset.sum_subset sub
+    rintro ⟨a,b⟩ hab hnot
+    have hn : (a,b) ≠ (i, Q.natDegree) := fun h => hnot (by simp [h])
+    by_contra h
+    have ha : a = P.natDegree := unique _ hab hn h
+    have he : a + b = i + Q.natDegree := Finset.HasAntidiagonal.mem_antidiagonal.mp hab
+    have hj' : b = j := by omega
+    exact hnot (by simp [ha,hj'])
+  rw [hone, Finset.sum_pair hne, hf, hf', add_comm] at heq
+  exact heq
+
+/-- At the smallest non-binary distance, both coefficients are positive
+and sum to exactly one, and all smaller distances in both factors are binary. -/
+private theorem firstComplementaryPair (P Q : ℝ[X]) (hP : P.Monic) (hQ : Q.Monic)
+    (hp : ∀ c ∈ P.coeffs, 0 ≤ c) (hq : ∀ c ∈ Q.coeffs, 0 ≤ c)
+    (hb : IsZeroOne (P * Q)) (fail : ¬ (IsZeroOne P ∧ IsZeroOne Q)) :
+    ∃ d : ℕ, (∀ k < d, ¬ (NonunitDrop P k ∨ NonunitDrop Q k)) ∧
+      0 < d ∧ ∃ i j : ℕ, i + d = P.natDegree ∧ j + d = Q.natDegree ∧
+        0 < P.coeff i ∧ 0 < Q.coeff j ∧ P.coeff i + Q.coeff j = 1 := by
+  classical
+  have ex : ∃ d, NonunitDrop P d ∨ NonunitDrop Q d := by
+    by_cases h : IsZeroOne P
+    · obtain ⟨d,hq'⟩ := badDropExists (P := Q) (fun q => fail ⟨h,q⟩)
+      exact ⟨d,Or.inr hq'⟩
+    obtain ⟨d,hp'⟩ := badDropExists h
+    exact ⟨d,Or.inl hp'⟩
+  let d := Nat.find ex
+  have early : ∀ k < d, ¬ (NonunitDrop P k ∨ NonunitDrop Q k) :=
+    fun _ hk => Nat.find_min ex hk
+  refine ⟨d,early,?_⟩
+  rcases Nat.find_spec ex with hp' | hq'
+  · exact firstInLeft P Q hP hQ hp hq hb d hp' early
+  obtain ⟨hd,j,i,hj,hi,pj,pi,he⟩ := firstInLeft Q P hQ hP hq hp
+    (by rw [mul_comm]; exact hb) d hq' (fun k hk bad => early k hk bad.symm)
+  exact ⟨hd,i,j,hi,hj,pi,pj,(add_comm _ _).trans he⟩
+
+
+/-- A monic factor of a monic binary polynomial has algebraic integer
+coefficients. This step needs no positivity hypothesis on either factor. -/
+private theorem binaryProduct_integralCoeff (P Q : ℝ[X]) (hP : P.Monic) (hQ : Q.Monic)
+    (hb : IsZeroOne (P * Q)) (i : ℕ) : IsIntegral ℤ (P.coeff i) := by
+  have lift : P * Q ∈ Polynomial.lifts (algebraMap ℤ ℝ) := by
+    apply (Polynomial.lifts_iff_coeff_lifts _).mpr
+    intro n
+    by_cases hz : (P * Q).coeff n = 0
+    · exact ⟨0, (map_zero _).trans hz.symm⟩
+    have ho : (P * Q).coeff n = 1 := Finset.mem_singleton.mp
+      (hb (Polynomial.mem_coeffs_iff.mpr ⟨n, Polynomial.mem_support_iff.mpr hz, rfl⟩))
+    exact ⟨1, (map_one _).trans ho.symm⟩
+  obtain ⟨F, hF⟩ := (Polynomial.mem_lifts _).mp lift
+  have hm : F.Monic := Polynomial.monic_of_injective
+    (FaithfulSMul.algebraMap_injective ℤ ℝ) (by rw [hF]; exact hP.mul hQ)
+  have hl := integralClosure.mem_lifts_of_monic_of_dvd_map ℝ hm hP
+    (show P ∣ F.map (algebraMap ℤ ℝ) from ⟨Q,hF⟩)
+  obtain ⟨x, hx⟩ := (Polynomial.lifts_iff_coeff_lifts _).mp hl i
+  rw [← hx]
+  exact (mem_integralClosure_iff ℤ ℝ).mp x.property
+
+/-- An algebraic integer strictly between zero and one cannot be rational. -/
+private theorem irrBetween (x : ℝ) (hx : IsIntegral ℤ x)
+    (h0 : 0 < x) (h1 : x < 1) : Irrational x := by
+  rintro ⟨q, rfl⟩
+  have hq : IsIntegral ℤ q :=
+    (isIntegral_algebraMap_iff (R := ℤ) (x := q) (algebraMap ℚ ℝ).injective).mp hx
+  obtain ⟨z, hz⟩ := IsIntegrallyClosed.isIntegral_iff.mp hq
+  change (z : ℚ) = q at hz
+  subst q
+  have hz0 : 0 < z := by exact_mod_cast h0
+  have hz1 : z < 1 := by exact_mod_cast h1
+  omega
+
+/-- At the first exceptional distance both entries are irrational
+algebraic integers in the open unit interval, with sum one. -/
+private theorem firstIrrationalPair (P Q : ℝ[X]) (hP : P.Monic) (hQ : Q.Monic)
+    (hp : ∀ c ∈ P.coeffs, 0 ≤ c) (hq : ∀ c ∈ Q.coeffs, 0 ≤ c)
+    (hb : IsZeroOne (P * Q)) (fail : ¬ (IsZeroOne P ∧ IsZeroOne Q)) :
+    ∃ d : ℕ, (∀ k < d, ¬ (NonunitDrop P k ∨ NonunitDrop Q k)) ∧
+      0 < d ∧ ∃ i j : ℕ, i + d = P.natDegree ∧ j + d = Q.natDegree ∧
+        0 < P.coeff i ∧ 0 < Q.coeff j ∧ P.coeff i + Q.coeff j = 1 ∧
+        IsIntegral ℤ (P.coeff i) ∧ IsIntegral ℤ (Q.coeff j) ∧
+        Irrational (P.coeff i) ∧ Irrational (Q.coeff j) := by
+  obtain ⟨d,earlier,hd,i,j,hi,hj,pi,qj,hs⟩ := firstComplementaryPair P Q hP hQ hp hq hb fail
+  have ip := binaryProduct_integralCoeff P Q hP hQ hb i
+  have iq := binaryProduct_integralCoeff Q P hQ hP (by rw [mul_comm]; exact hb) j
+  exact ⟨d,earlier,hd,i,j,hi,hj,pi,qj,hs,ip,iq,
+    irrBetween _ ip pi (by linarith), irrBetween _ iq qj (by linarith)⟩
+
+-- proof:
+by
+  intro P Q R hP hQ hp hq h hR
+  subst R
+  by_cases yes : IsZeroOne P ∧ IsZeroOne Q
+  · exact Or.inl yes
+  obtain ⟨d, _, hd, i, j, hi, hj, pi, qj, he, ip, iq, rp, rq⟩ :=
+    firstIrrationalPair P Q hP hQ hp hq hR yes
+  refine Or.inr ⟨d, i, j, hd, hi, hj, pi, qj, he, ip, iq, rp, rq, ?_⟩
+  by_contra! bad
+  apply rp
+  refine ⟨1 / 2, ?_⟩
+  norm_num
+  linarith [bad.1, bad.2]
