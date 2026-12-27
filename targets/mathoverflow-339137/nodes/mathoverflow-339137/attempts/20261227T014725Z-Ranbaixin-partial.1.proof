@@ -1,0 +1,86 @@
+-- hole: criterion
+private theorem coeffPositive (P : ℝ[X]) (hp : ∀ c ∈ P.coeffs, 0 ≤ c)
+    (i : ℕ) (hi : P.coeff i ≠ 0) : 0 < P.coeff i :=
+  lt_of_le_of_ne (hp _ (Polynomial.mem_coeffs_iff.mpr
+    ⟨i, Polynomial.mem_support_iff.mpr hi, rfl⟩)) (Ne.symm hi)
+
+private theorem topInduction (d : ℕ) :
+    ∀ (P Q : ℝ[X]), P.Monic → Q.Monic →
+      (∀ c ∈ P.coeffs, 0 ≤ c) → (∀ c ∈ Q.coeffs, 0 ≤ c) → IsZeroOne (P * Q) →
+      (∀ a b : ℕ, a < P.natDegree → a + Q.natDegree = b + P.natDegree →
+        P.coeff a ≠ 0 → Q.coeff b ≠ 0 → False) →
+      ∀ i : ℕ, i + d = P.natDegree → P.coeff i ≠ 0 → P.coeff i = 1 := by
+  induction d using Nat.strong_induction_on with
+  | h d ih =>
+    intro P Q hP hQ hp hq hbin hsep i hi hpi
+    have hswap : ∀ a b : ℕ, a < Q.natDegree → a + P.natDegree = b + Q.natDegree →
+        Q.coeff a ≠ 0 → P.coeff b ≠ 0 → False := by
+      intro a b ha he hqa hpb
+      exact hsep b a (by omega) he.symm hpb hqa
+    let n := i + Q.natDegree
+    let S := Finset.HasAntidiagonal.antidiagonal n
+    let f := fun z : ℕ × ℕ => P.coeff z.1 * Q.coeff z.2
+    have hS : (i, Q.natDegree) ∈ S := Finset.HasAntidiagonal.mem_antidiagonal.mpr rfl
+    have hf : f (i, Q.natDegree) = P.coeff i := by simp [f, hQ.coeff_natDegree]
+    have sumEq : ∑ z ∈ S, f z = (P * Q).coeff n := (Polynomial.coeff_mul P Q n).symm
+    have hnn : ∀ z ∈ S, 0 ≤ f z := by
+      rintro ⟨a,b⟩ _
+      change 0 ≤ P.coeff a * Q.coeff b
+      by_cases ha : P.coeff a = 0
+      · simp [ha]
+      by_cases hb : Q.coeff b = 0
+      · simp [hb]
+      exact (mul_pos (coeffPositive P hp a ha) (coeffPositive Q hq b hb)).le
+    have hpos := coeffPositive P hp i hpi
+    have hprod : 0 < (P * Q).coeff n := by
+      rw [← sumEq]
+      exact (hf.symm ▸ hpos : 0 < f (i, Q.natDegree)).trans_le (Finset.single_le_sum hnn hS)
+    have hone : (P * Q).coeff n = 1 := Finset.mem_singleton.mp
+      (hbin (Polynomial.mem_coeffs_iff.mpr ⟨n, Polynomial.mem_support_iff.mpr hprod.ne', rfl⟩))
+    rw [← hf, ← hone, ← sumEq]
+    symm
+    apply Finset.sum_eq_single_of_mem _ hS
+    rintro ⟨a,b⟩ hab hne
+    by_cases ha : P.coeff a = 0
+    · simp [f, ha]
+    by_cases hb : Q.coeff b = 0
+    · simp [f, hb]
+    exfalso
+    have he : a + b = i + Q.natDegree := Finset.HasAntidiagonal.mem_antidiagonal.mp hab
+    have ha' := Polynomial.le_natDegree_of_ne_zero ha
+    have hb' := Polynomial.le_natDegree_of_ne_zero hb
+    have hlt : i < a := by
+      by_contra h
+      exact hne (Prod.ext (by dsimp; omega) (by dsimp; omega))
+    have htop : a < P.natDegree := by
+      by_contra h
+      exact hsep i b (by omega) (by omega) hpi hb
+    have hpa := ih (P.natDegree - a) (by omega) P Q hP hQ hp hq hbin hsep a (by omega) ha
+    have hqb := ih (Q.natDegree - b) (by omega) Q P hQ hP hq hp
+      (by rw [mul_comm]; exact hbin) hswap b (by omega) hb
+    have sub : {(a,b), (i,Q.natDegree)} ⊆ S :=
+      Finset.insert_subset hab (Finset.singleton_subset_iff.mpr hS)
+    have hsum := Finset.sum_le_sum_of_subset_of_nonneg (f := f) sub (fun z hz _ => hnn z hz)
+    rw [sumEq, hone, Finset.sum_pair hne, hf] at hsum
+    have hunit : f (a,b) = 1 := by simp [f, hpa, hqb]
+    rw [hunit] at hsum
+    linarith
+
+private theorem leadingGapCriterion : ∀ P Q : ℝ[X], P.Monic → Q.Monic →
+    (∀ c ∈ P.coeffs, 0 ≤ c) → (∀ c ∈ Q.coeffs, 0 ≤ c) → IsZeroOne (P * Q) →
+    (∀ a b : ℕ, a < P.natDegree → a + Q.natDegree = b + P.natDegree →
+      P.coeff a ≠ 0 → Q.coeff b ≠ 0 → False) → IsZeroOne P := by
+  intro P Q hP hQ hp hq hb hs c hc
+  obtain ⟨i, hi, rfl⟩ := Polynomial.mem_coeffs_iff.mp hc
+  have hne := Polynomial.mem_support_iff.mp hi
+  exact Finset.mem_singleton.mpr (topInduction (P.natDegree - i) P Q hP hQ hp hq hb hs i
+    (Nat.add_sub_of_le (Polynomial.le_natDegree_of_ne_zero hne)) hne)
+
+-- proof:
+by
+  intro P Q R hP hQ hp hq h hR hs
+  subst R
+  refine ⟨leadingGapCriterion P Q hP hQ hp hq hR hs,
+    leadingGapCriterion Q P hQ hP hq hp (by rw [mul_comm]; exact hR) ?_⟩
+  intro a b ha he hqa hpb
+  exact hs b a (by omega) he.symm hpb hqa
