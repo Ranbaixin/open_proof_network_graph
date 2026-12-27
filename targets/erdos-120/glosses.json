@@ -1,5 +1,5 @@
 {
-  "rendered_from": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
+  "rendered_from": "3d8b9239b5de054791036a8e2873c0db53df03d7",
   "schema": "glosses/v3",
   "subjects": [
     {
@@ -17,6 +17,24 @@
       "kind": "witness",
       "lean_hash": "850e73e7ab8971f07455cb6762f4a0ea04a0caeb603bff8869519d1bb36ac2db",
       "module": null,
+      "node": "erdos-120",
+      "record": "gloss"
+    },
+    {
+      "chains": [],
+      "file": "nodes/erdos-120/attempts/20261227T192442Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "03f2b06bab303f5eee5cb10b3fa0ef81fa824e3eeb830a3660e9f9da0b95b413",
+      "module": null,
+      "node": "erdos-120",
+      "record": "explainer"
+    },
+    {
+      "chains": [],
+      "file": "nodes/erdos-120/attempts/20261227T192442Z-Ranbaixin-partial.lean",
+      "kind": "partial",
+      "lean_hash": "03f2b06bab303f5eee5cb10b3fa0ef81fa824e3eeb830a3660e9f9da0b95b413",
+      "module": "attempts/20261227T192442Z-Ranbaixin-partial.lean",
       "node": "erdos-120",
       "record": "gloss"
     },

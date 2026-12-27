@@ -348,6 +348,15 @@
       "active": [],
       "history_count": 1
     },
+    "erdos-1159": {
+      "active": [
+        {
+          "expires": "2026-12-27T22:53:17Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "erdos-1199": {
       "active": [],
       "history_count": 1
@@ -597,12 +606,7 @@
       "history_count": 1
     },
     "manickam-miklos-singhi-conjecture": {
-      "active": [
-        {
-          "expires": "2026-12-27T20:03:05Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "mathoverflow-235893": {
@@ -762,12 +766,7 @@
       "history_count": 3
     },
     "tx-graffiti-conjecture-3": {
-      "active": [
-        {
-          "expires": "2026-12-27T19:47:38Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "variant-0691f5bb": {
@@ -1197,5 +1196,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T19:42:55Z"
+  "snapshot_at": "2026-12-27T20:07:53Z"
 }

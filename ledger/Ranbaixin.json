@@ -622,6 +622,24 @@
       "status": "active",
       "target": "green-28",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-27T20:02:35Z",
+      "line": "proof",
+      "merge_commit": "3d8b9239b5de054791036a8e2873c0db53df03d7",
+      "node": "erdos-595",
+      "status": "active",
+      "target": "erdos-595",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",

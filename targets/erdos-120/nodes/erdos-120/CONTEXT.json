@@ -1,8 +1,14 @@
 {
   "annexes": [],
   "attempts": {
-    "assemblies": [],
-    "count": 0,
+    "assemblies": [
+      {
+        "bytes": 7969,
+        "hash": "03f2b06bab303f5eee5cb10b3fa0ef81fa824e3eeb830a3660e9f9da0b95b413",
+        "path": "targets/erdos-120/nodes/erdos-120/attempts/20261227T192442Z-Ranbaixin-partial.lean"
+      }
+    ],
+    "count": 1,
     "failure_class_histogram": {},
     "records": [],
     "refuted_route_classes": [],
@@ -50,7 +56,7 @@
     "present": false,
     "trust_base": null
   },
-  "rendered_from": "3f302a5b77e6a04138bc08a281ca50264bc96acc",
+  "rendered_from": "3d8b9239b5de054791036a8e2873c0db53df03d7",
   "review": null,
   "schema": "context/v13",
   "shelved": null,
