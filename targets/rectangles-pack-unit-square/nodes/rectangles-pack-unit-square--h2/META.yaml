@@ -1,6 +1,6 @@
 schema: meta/v2
 id: rectangles-pack-unit-square--h2
-status: ready
+status: proved
 deps: []
 statement-hash: 6f75c76e3b14740d0de3f505dd73517f986b3736f56223ce6247b74916030116
 origin: compiler-derived
