@@ -1,0 +1,17 @@
+schema: meta/v2
+id: variant-40237b19
+status: ready
+deps: []
+statement-hash: d8b94744de55e65a9fa2b0a4e12e1d1d10e39e95f32989ef0c0c5f4e5318e9d4
+origin: variant
+provenance:
+  author: Ranbaixin
+  model: OpenAI GPT-6 via Codex
+  source: null
+  date: '2026-12-28'
+tutorial: false
+acknowledged_hazards:
+- checker: off-by-one-range
+  location: 0 < N
+  justification: A108864 enumerates positive integers. The defining predicate A excludes
+    zero. The proof handles N = 1 separately because it has no positive proper divisor.
