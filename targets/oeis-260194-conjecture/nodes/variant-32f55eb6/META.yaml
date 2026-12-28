@@ -1,0 +1,12 @@
+schema: meta/v2
+id: variant-32f55eb6
+status: ready
+deps: []
+statement-hash: 80f9ba4bf0366fa4c589d6c79a73675ce10898bf5c2d27f1781d3212919776be
+origin: variant
+provenance:
+  author: Ranbaixin
+  model: OpenAI GPT-6 via Codex
+  source: null
+  date: '2026-12-28'
+tutorial: false
