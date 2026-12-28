@@ -1,0 +1,23 @@
+schema: meta/v2
+id: variant-53733cdc
+status: ready
+deps: []
+statement-hash: 7f36c6c5417202cae51515975d337734f1e78e09b4ca6eed7d49a6a706388e2c
+origin: variant
+provenance:
+  author: Ranbaixin
+  model: OpenAI GPT-6 via Codex
+  source: null
+  date: '2026-12-28'
+tutorial: false
+acknowledged_hazards:
+- checker: off-by-one-range
+  location: 1 < x
+  justification: The root quantifies over positive natural numbers x with x different
+    from 1. Over naturals this is precisely x greater than 1. The extremal orbit starts
+    at 2.
+- checker: off-by-one-range
+  location: 9 ≤ n
+  justification: Index zero is the starting value. The bound is inclusive at n = 9.
+    The orbit from 2 is still below 10000 at all indices 0 through 8, ending that
+    segment at 7037.
