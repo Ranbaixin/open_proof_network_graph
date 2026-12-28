@@ -351,23 +351,18 @@
     "erdos-1159": {
       "active": [
         {
-          "expires": "2026-12-27T22:53:17Z",
+          "expires": "2026-12-28T03:55:17Z",
           "pseudonym": "Ranbaixin"
         }
       ],
-      "history_count": 1
+      "history_count": 2
     },
     "erdos-1199": {
       "active": [],
       "history_count": 1
     },
     "erdos-120": {
-      "active": [
-        {
-          "expires": "2026-12-27T21:55:04Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "erdos-156": {
@@ -547,12 +542,7 @@
       "history_count": 1
     },
     "green-28": {
-      "active": [
-        {
-          "expires": "2026-12-27T21:34:29Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "green-29": {
@@ -560,12 +550,7 @@
       "history_count": 1
     },
     "green-70": {
-      "active": [
-        {
-          "expires": "2026-12-27T20:24:24Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "greens-open-problems-31-green-31-upper": {
@@ -613,30 +598,33 @@
       "history_count": 1
     },
     "oeis-100800-conjecture": {
+      "active": [],
+      "history_count": 1
+    },
+    "oeis-179524-conjecture4": {
       "active": [
         {
-          "expires": "2026-12-27T21:03:55Z",
+          "expires": "2026-12-28T03:57:29Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
+    "oeis-179537-conjecture3": {
+      "active": [
+        {
+          "expires": "2026-12-28T04:18:39Z",
           "pseudonym": "Ranbaixin"
         }
       ],
       "history_count": 1
     },
     "oeis-241898-conjecture-2": {
-      "active": [
-        {
-          "expires": "2026-12-27T20:47:22Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "oeis-331631-conjecture": {
-      "active": [
-        {
-          "expires": "2026-12-27T20:36:31Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "of-t2-of-toronto-space": {
@@ -752,12 +740,7 @@
       "history_count": 1
     },
     "stability-threshold-tight": {
-      "active": [
-        {
-          "expires": "2026-12-27T22:14:18Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 3
     },
     "tx-graffiti-conjecture-3": {
@@ -1161,12 +1144,7 @@
       "history_count": 1
     },
     "variant-fc1a13e5": {
-      "active": [
-        {
-          "expires": "2026-12-27T20:49:12Z",
-          "pseudonym": "Ranbaixin"
-        }
-      ],
+      "active": [],
       "history_count": 1
     },
     "vizing-conjecture--h1": {
@@ -1191,5 +1169,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-27T20:15:53Z"
+  "snapshot_at": "2026-12-28T01:23:40Z"
 }

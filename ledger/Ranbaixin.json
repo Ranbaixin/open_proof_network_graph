@@ -694,6 +694,42 @@
       "status": "active",
       "target": "erdos-120",
       "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "attempts/20261228T010251Z-Ranbaixin-partial.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-28T01:15:59Z",
+      "line": "proof",
+      "merge_commit": "e1dad0c8761b2d87f7986ea591a5d1fa6a5a05b9",
+      "node": "erdos-1159",
+      "status": "active",
+      "target": "erdos-1159",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
+    },
+    {
+      "artifact": "Proof.lean",
+      "automation": {
+        "framework": "OpenAI Codex",
+        "method": "agent",
+        "models": [
+          "OpenAI GPT-6"
+        ],
+        "tool_setup": "Offline Lean 4.33.1 with pinned Mathlib, leanchecker replay for completed lemmas, hosted OPN precheck."
+      },
+      "date": "2026-12-28T01:15:59Z",
+      "line": "proof",
+      "merge_commit": "e1dad0c8761b2d87f7986ea591a5d1fa6a5a05b9",
+      "node": "erdos-1159--h1",
+      "status": "active",
+      "target": "erdos-1159",
+      "tooling": "OpenAI GPT-6 OpenAI Codex"
     }
   ],
   "identity": "Ranbaixin",
