@@ -3698,8 +3698,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 1
+        "active": [
+          {
+            "expires": "2026-12-28T04:37:58Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 2
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -4953,8 +4958,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-28T05:27:31Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -10503,13 +10513,18 @@
     },
     {
       "annex_present": false,
-      "attempts": 0,
+      "attempts": 1,
       "bounty": false,
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-28T04:44:48Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -10524,11 +10539,48 @@
       "statement_hash": "472e36afa8d7f8751b2cd66bfab2193bc40dd905930ff2c56256febafaff4255",
       "status": "ready",
       "tags": {
-        "deps": [],
+        "deps": [
+          "erdos-61--h1",
+          "erdos-61--h2"
+        ],
         "library": [
           "Analysis",
           "Combinatorics",
           "Data"
+        ]
+      },
+      "target_id": "erdos-61",
+      "tutorial": false
+    },
+    {
+      "annex_present": false,
+      "attempts": 0,
+      "bounty": false,
+      "cause": null,
+      "claimable": true,
+      "claims": {
+        "active": [],
+        "history_count": 0
+      },
+      "dormant": false,
+      "failure_class_histogram": {},
+      "literature": null,
+      "literature_proposed": null,
+      "needs": "proof",
+      "node_id": "erdos-61--h2",
+      "origin": "compiler-derived",
+      "ready_since": "2026-12-28T02:36:08Z",
+      "refuted_route_classes": [],
+      "relation": null,
+      "statement_hash": "24759767de98218608e6b2222c55af39e0ff4cfe73051dcf22020321ad71d1fa",
+      "status": "ready",
+      "tags": {
+        "deps": [],
+        "library": [
+          "Algebra",
+          "Combinatorics",
+          "Data",
+          "Logic"
         ]
       },
       "target_id": "erdos-61",
@@ -12248,8 +12300,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-28T05:17:34Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -24503,8 +24560,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-28T05:01:42Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -24748,8 +24810,13 @@
       "cause": null,
       "claimable": true,
       "claims": {
-        "active": [],
-        "history_count": 0
+        "active": [
+          {
+            "expires": "2026-12-28T04:49:50Z",
+            "pseudonym": "Ranbaixin"
+          }
+        ],
+        "history_count": 1
       },
       "dormant": false,
       "failure_class_histogram": {},
@@ -36138,6 +36205,6 @@
       "tutorial": false
     }
   ],
-  "rendered_from": "e1dad0c8761b2d87f7986ea591a5d1fa6a5a05b9",
+  "rendered_from": "92a29e70ddc3397fdd37bef3149a285c4d79a2d2",
   "schema": "frontier/v8"
 }

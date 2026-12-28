@@ -57,8 +57,13 @@
       "history_count": 2
     },
     "erdos-1088": {
-      "active": [],
-      "history_count": 1
+      "active": [
+        {
+          "expires": "2026-12-28T04:37:58Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 2
     },
     "erdos-1094": {
       "active": [],
@@ -344,6 +349,15 @@
       "active": [],
       "history_count": 2
     },
+    "erdos-111": {
+      "active": [
+        {
+          "expires": "2026-12-28T05:27:31Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
     "erdos-1111": {
       "active": [],
       "history_count": 1
@@ -411,6 +425,15 @@
     },
     "erdos-595": {
       "active": [],
+      "history_count": 1
+    },
+    "erdos-61": {
+      "active": [
+        {
+          "expires": "2026-12-28T04:44:48Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "erdos-624": {
@@ -483,6 +506,15 @@
     },
     "erdos-740": {
       "active": [],
+      "history_count": 1
+    },
+    "erdos-75": {
+      "active": [
+        {
+          "expires": "2026-12-28T05:17:34Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
       "history_count": 1
     },
     "erdos-802": {
@@ -614,6 +646,24 @@
       "active": [
         {
           "expires": "2026-12-28T04:18:39Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
+    "oeis-180017-conjecture": {
+      "active": [
+        {
+          "expires": "2026-12-28T05:01:42Z",
+          "pseudonym": "Ranbaixin"
+        }
+      ],
+      "history_count": 1
+    },
+    "oeis-189286-conjecture-3": {
+      "active": [
+        {
+          "expires": "2026-12-28T04:49:50Z",
           "pseudonym": "Ranbaixin"
         }
       ],
@@ -1169,5 +1219,5 @@
     }
   },
   "schema": "claims/v1",
-  "snapshot_at": "2026-12-28T01:23:40Z"
+  "snapshot_at": "2026-12-28T02:45:50Z"
 }
